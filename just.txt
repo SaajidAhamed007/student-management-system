@@ -1,0 +1,13 @@
+MODELS:
+    1.user
+    2.homeworks
+    3.progressReport
+    4.message
+    5.announcement
+    6.event
+    7.submission
+    8.sectionSchema
+
+Delete users (optional)	⚠️	❌ Add
+Dashboard summary (optional)	⚠️	❌ Add
+Controlled signup handling	⚠️	❌ Optional
